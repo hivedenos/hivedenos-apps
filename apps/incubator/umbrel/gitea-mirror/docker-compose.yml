@@ -7,8 +7,13 @@ services:
       APP_PORT: 4321
 
   web:
-    image: ghcr.io/raylabshq/gitea-mirror:v3.59.0@sha256:a300171408380fa8c8c2892a9dc03273dc533a491f1daae61b997f6ba42ed60a
+    image: ghcr.io/raylabshq/gitea-mirror:v3.61.4@sha256:ecaffbbb077f41c8b6b1b856ae0d77fa2416a8dd4f247963acd3022388dee6fe
     restart: on-failure
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
     user: "1000:1000"
     volumes:
       - ${APP_DATA_DIR}/data:/app/data
