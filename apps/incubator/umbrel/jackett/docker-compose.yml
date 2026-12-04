@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/* /dl/*"
 
   server:
-    image: linuxserver/jackett:0.25.72@sha256:fac2214aadf702eaa890b1a2b34ae01c41cf97047ada3a8164bfd6b3f7c2b8e1
+    image: linuxserver/jackett:0.25.84@sha256:b5fb9a275e70b89b436409c8e238870a79b801f9e42d8202d74bc5653fcaa370
     restart: on-failure
     volumes:
       - ${APP_DATA_DIR}/data:/config
