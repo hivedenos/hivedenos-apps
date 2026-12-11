@@ -5,7 +5,7 @@ storage:
 name: Gitea Mirror
 tagline: Mirror your GitHub repositories to a Gitea instance automatically
 category: developer
-version: "3.72.0"
+version: "3.75.0"
 port: 4322
 description: >-
   Gitea Mirror automatically mirrors your GitHub repositories to a self-hosted Gitea instance. It supports mirroring public and private repositories, organizations, starred repos, issues, wikis, and pull requests.
@@ -44,12 +44,10 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: |-
-  - Mirrors follow renamed GitHub organizations and users by their stable IDs. If another account takes over the old name, syncing pauses. Existing mirrors stay in place until you use Move.
-  - Change the server log level temporarily in Configuration. Restarting restores the configured level.
-  - Dates are shorter, Activity Log CSV exports keep each timestamp in one column, and mirrored pull requests use unambiguous dates.
-  - The interface supports seven languages, and Gitee is available as a beta source.
+  - Mirror GitLab issues and merge requests, including comments, labels, milestones, and uploaded files. Give your source token `read_api` access to include comments, labels, and milestones, even for public projects. Confidential issues and internal notes are not copied.
+  - Forgejo pull requests from deleted forks now retain their changed files instead of being retried on every sync.
 
-  Back up your destination instance and `data/gitea-mirror.db` before updating. The database migrates on startup. GitHub organization and user IDs are recorded the next time their repositories are listed.
+  Back up your destination instance and `data/gitea-mirror.db` before updating. If upgrading from before 3.73.0, review Repository Selection: private and archived repository imports start enabled. Turn them off if you want to exclude those repositories.
 
   If upgrading from before 3.66.0, rescan repositories before renaming or transferring them so their source IDs are recorded. Check the source before syncing if a repository's old name is reused. If a source becomes private, make its mirror private before adding sensitive content. Visibility checks can reuse a cached result for up to an hour.
 
@@ -57,5 +55,7 @@ releaseNotes: |-
 
   Review release retention, tag filters, and attachment pruning before the first sync. These settings can delete releases or attachments. If you mirrored untrusted Forgejo repositories with a source token before the external-asset security fixes, rotate that token.
 
-  [Full release notes](https://github.com/RayLabsHQ/gitea-mirror/compare/v3.70.0...v3.72.0)
+  If you use a private CA, reissue any CA certificate that lacks the CA:TRUE constraint and use a supported certificate file extension.
+
+  [Full release notes](https://github.com/RayLabsHQ/gitea-mirror/releases/tag/v3.75.0)
 path: ""
