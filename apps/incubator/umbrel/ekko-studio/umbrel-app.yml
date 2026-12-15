@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: ai
 name: Ekko Studio
-version: "0.8.43"
+version: "0.8.45"
 tagline: Manage your AI agent from your browser
 description: >-
   Ekko Studio is a browser workspace for AI agents, with conversations, file tools, persistent memory, skills, and model settings. It includes both the Ekko and Hermes runtimes so you can choose an agent for each conversation.
@@ -30,19 +30,19 @@ releaseNotes: >-
   ⚠️ Agent tools now default to Full access, with Studio approving tool requests automatically. For supported direct chats, choose Ask before running from the shield menu to require approval on future turns.
 
 
-  This update improves chats, Bot settings, and account information:
+  This update makes conversations easier to organize and improves chat controls:
 
 
-  - Saves Bot presets without rechecking an unchanged model selection, and preserves your edits when a new model cannot be verified so you can retry.
+  - Archive multiple conversations at once and restore them from history without stopping running tasks.
 
-  - Marks streamed replies as incomplete when a model announces a tool call without providing its contents, rather than treating progress text as the final answer.
+  - Adjust reasoning strength using model-specific options, with improved keyboard accessibility.
 
-  - Improves compatibility with Claude OAuth subscription accounts in ordinary chats, including requests that could return rate-limit errors.
+  - Fixes stopped Bot tasks unexpectedly restarting when callbacks arrive and removes duplicate pending stop notifications.
 
-  - Shows EkkoCloud app access, service status, and applicable expiry dates from the sidebar account menu, with a retry option when details cannot be loaded.
+  - Improves the login page with password visibility, theme, and language controls.
 
 
-  Full release notes can be found at https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.43
+  Full release notes can be found at https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.45
 developer: EKKOLearnAI
 website: https://github.com/EKKOLearnAI/ekko-studio
 dependencies: []

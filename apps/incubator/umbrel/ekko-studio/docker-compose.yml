@@ -4,7 +4,7 @@ services:
       APP_HOST: ekko-studio_server_1
       APP_PORT: 6060
   server:
-    image: ekkoye8888/hermes-web-ui:v0.8.43@sha256:0f96bece4f78cf3ec4210b95323fa493dc780d8d8056bd856020e2c12976a21f
+    image: ekkoye8888/hermes-web-ui:v0.8.45@sha256:6fe7eb809ea40e4a27c2f67d9c57dadc5b234e4a5e20f10527ff4050b38dbc3c
     user: "1000:1000"
     init: true
     restart: on-failure
