@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T07:43:54Z",
+  "generated_at": "2026-12-19T07:16:48Z",
   "total_apps": 1233,
-  "catalog_sha256": "b0239212df51e7c3f1bb065224aae124747f701dfa42852ab2eef686519172d2",
+  "catalog_sha256": "242e479cc820b476f4bc353462bba0bd4ce68ef4fae7821357271ae3b1d3a69a",
   "channels": {
     "stable": {
       "total_apps": 1,
@@ -24,16 +24,16 @@
     {
       "id": "awesome-docker-compose",
       "repo": "https://awesome-docker-compose.com",
-      "commit": "html-188353ba55d0571c",
+      "commit": "html-073620ca7c5ed6dc",
       "total_apps": 770,
-      "generated_at": "2026-12-18T07:42:27Z"
+      "generated_at": "2026-12-19T07:14:59Z"
     },
     {
       "id": "umbrel",
       "repo": "https://github.com/getumbrel/umbrel-apps.git",
-      "commit": "1e2f2391be5102390c108f54f3c19c2d1379f325",
+      "commit": "c79b1e5905ef29db288d9b9fa4824a19b7b58a9b",
       "total_apps": 464,
-      "generated_at": "2026-12-18T07:26:43Z"
+      "generated_at": "2026-12-19T07:07:29Z"
     }
   ]
 }
