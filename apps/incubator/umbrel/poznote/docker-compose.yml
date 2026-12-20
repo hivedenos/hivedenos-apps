@@ -7,7 +7,7 @@ services:
       APP_PORT: 80
 
   app:
-    image: ghcr.io/timothepoznanski/poznote:7.5.0@sha256:7f447ad1feb311795deea8c6c581e705d729134257b877582309a8d28a461d85
+    image: ghcr.io/timothepoznanski/poznote:7.6.2@sha256:e3816625f0fb9d71034874b4f5a365bd46478753a0c36e9fe5b53fdf765daff7
     restart: on-failure
     environment:
       SQLITE_DATABASE: /var/www/html/data/database/poznote.db
@@ -23,7 +23,7 @@ services:
       start_period: 10s
 
   mcp:
-    image: ghcr.io/timothepoznanski/poznote-mcp:7.5.0@sha256:87d5beec3d93251f17c40d58256f7832496c46cbad16275a8f4ab60defab2c6d
+    image: ghcr.io/timothepoznanski/poznote-mcp:7.6.2@sha256:f9673dd915cceaa8eb4c6cfd05fca622842bb76818f2a2d0a6713b821c67dac0
     restart: on-failure
     environment:
       POZNOTE_API_URL: http://poznote_app_1:80/api/v1
