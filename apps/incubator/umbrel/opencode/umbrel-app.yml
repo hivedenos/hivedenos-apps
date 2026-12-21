@@ -5,7 +5,7 @@ storage:
 name: OpenCode
 tagline: The open source AI coding agent
 category: ai
-version: "2.6.3"
+version: "2.6.6"
 port: 4096
 description: >-
   OpenCode is an open source AI coding agent designed to enhance your development
@@ -35,21 +35,19 @@ gallery:
   - 3.webp
   - 4.webp
 releaseNotes: |-
-  OpenCode has a new, faster web app. Your sessions, tabs and settings carry over.
+  Back up OpenCode before updating. If you're coming from a version earlier than 2.6, set a timeout for any code automations that relied on the old 30-second limit.
 
-  Before updating, back up OpenCode and check your browser. The new web app needs Chrome or Edge 137+, Firefox 153+, Safari 27+, or iOS/iPadOS 27+ on iPhone and iPad.
-
-  If your code automations relied on the old 30-second limit, set a timeout for them.
+  Upgrading from OpenCode 1? Use your login details from umbrelOS, update your plugins and check your models, agents and MCP servers. By default, OpenCode 2 can read and edit files outside your project folder without asking.
 
   What's new:
-  - Choose top tabs, side tabs or a sidebar with pinned and recent sessions in Settings → Preferences. The old Inbox and tab groups are gone.
-  - Home lists every project's sessions by day.
-  - Edit automations without losing their history.
-  - Use skills from connected MCP servers without turning on an experimental setting.
 
-  Upgrading from OpenCode 1? Update your plugins and check your models, agents and MCP servers. OpenCode 2 no longer asks before reading or editing files outside your project folder.
+  - Choose which keys send a prompt and which start a new line in Settings → Shortcuts → Prompt.
+  - Collapse pinned chats and projects in the sidebar, or right-click a project to manage several chats at once.
+  - Try experimental GUI plugins in the web app.
+  - Scroll through the Media panel without switching pages.
+  - Fixed project icon uploads and blurry bold text in the web app.
 
-  Full release notes can be found at https://github.com/anomalyco/opencode/releases/tag/v2.6.3
+  Full release notes can be found at https://github.com/anomalyco/opencode/releases/tag/v2.6.6
 
 dependencies: []
 submitter: besoeasy

@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: LazyLibrarian
-version: "dea688c7"
+version: "05e43927"
 tagline: Manage and automate your digital reading library
 description: >-
   LazyLibrarian is a self-hosted collection manager for ebooks, audiobooks, magazines, and comics. Follow authors, track wanted titles, search for releases, and organize your digital reading library.
@@ -50,18 +50,13 @@ description: >-
 
 
   LazyLibrarian is protected by Umbrel authentication. If you expose it outside Umbrel's protected app proxy, enable LazyLibrarian's own authentication in its Interface settings.
-releaseNotes: >-
-  This update improves book searching and Calibre library integration.
+releaseNotes: |-
+  - Fixed garbled file and folder names when importing books with curly quotes, long dashes or non-Latin characters in their titles.
+  - LazyLibrarian now skips unnecessary background tasks at startup.
+  - Fixed a formatting issue that could prevent some readers from opening the OPDS catalog.
+  - If you use LazyLibrarian's own login form, it now respects your session timeout instead of signing you out after an hour of inactivity.
 
-
-  - Manual title-only searches now leave the author out of the query.
-
-  - Calibre imports can locate book folders when author names contain accents or folder names have been shortened.
-
-  - Newznab and Torznab providers can filter words from search terms for services that reject certain keywords.
-
-
-  Full release notes can be found at https://gitlab.com/LazyLibrarian/LazyLibrarian/-/compare/c537b374...dea688c7
+  Full release notes can be found at https://gitlab.com/LazyLibrarian/LazyLibrarian/-/compare/155784b1...05e43927
 
 developer: LazyLibrarian
 website: https://lazylibrarian.gitlab.io/

@@ -5,7 +5,7 @@ services:
       APP_PORT: 5299
 
   server:
-    image: ghcr.io/linuxserver/lazylibrarian:dea688c7-ls414@sha256:d61d481371cf72eff969c0a677104fa232dfabfcf4bc276563412e29d5e2869f
+    image: ghcr.io/linuxserver/lazylibrarian:05e43927-ls425@sha256:9ce219d80d2edc8f922c9132917edcdb4a5ac875bd0bbd96272041c060cdb758
     restart: on-failure
     stop_grace_period: 1m
     environment:
