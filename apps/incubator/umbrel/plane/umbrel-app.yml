@@ -2,22 +2,35 @@ manifestVersion: 1.1
 id: plane
 category: files
 name: Plane
-version: "1.5.2"
+version: "1.5.3"
 tagline: Modern project management for all teams
 description: >-
-  Meet Plane, an open-source project management tool to track issues, run sprints cycles, and manage product roadmaps without the chaos of managing the tool itself. 🧘‍♀️
+  Plane is an open-source project management app for planning work, running sprints and keeping project docs in one place. Break a project into work items, give each one an owner, a priority and a due date, and always know what is done and what is left.
 
 
-  🌟 Features
-    - Issues Efficiently create and manage tasks with a robust rich text editor that supports file uploads. Enhance organization and tracking by adding sub-properties and referencing related issues.
-    - Cycles Maintain your team's momentum with Cycles. Track progress effortlessly using burn-down charts and other insightful tools.
-    - Modules Simplify complex projects by dividing them into smaller, manageable modules.
-    - Views Customize your workflow by creating filters to display only the most relevant issues. Save and share these views with ease.
-    - Pages Capture and organize ideas using Plane Pages, complete with AI capabilities and a rich text editor. Format text, insert images, add hyperlinks, or convert your notes into actionable items.
-    - Analytics Access real-time insights across all your Plane data. Visualize trends, remove blockers, and keep your projects moving forward.
+  - Break work down into sub-items, with labels, estimates, attachments and comments, and mark what is blocking what
+
+  - See the same work as a list, board, calendar, spreadsheet or timeline
+
+  - Plan sprints with cycles, and follow progress on a burndown chart
+
+  - Group bigger pieces of work into modules, each with its own lead, members and dates
+
+  - Save the filters you use most as views, and share them with your team
+
+  - Write specs, notes and checklists in pages next to the work, and export them as PDF or Markdown
+
+  - Collect requests in one intake queue, then accept, decline or snooze each one
+
+  - Compare work created with work completed in analytics
+
+  - Publish a project as a public board, with optional comments, reactions and votes
 
 
-  The Plane admin panel can be reached at `umbrel.local:8762/god-mode`
+  Invite your team as admins, members or guests, keep projects public or private within the workspace, and export your work items as CSV, Excel or JSON.
+
+
+  The Plane admin panel, where you set up email and sign-in options, can be reached at `umbrel.local:8762/god-mode`.
 developer: Plane Software Inc.
 website: http://plane.so/
 repo: https://github.com/makeplane/plane
@@ -34,19 +47,18 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: |
-  This update includes important security fixes for shared boards, attachments, invitations, and sign-in rate limits. Self-hosted users are encouraged to update.
+  After updating, instance admins must sign in to the admin panel (God Mode) again. Your regular Plane session stays active.
 
-  - Expanded sub-work items now stay expanded after refreshing the page.
-  - Improved mobile layouts, project navigation, and settings scrolling.
-  - Fixed attachment names for files without an extension.
-  - Improved page loading and caching, including when several people share a network.
-  - Tightened access to attachments and shared boards, protected invitation links, and strengthened rich-text and PDF export security.
+  Use the invitation link to join a workspace if your email is unverified or you're signing up with a password while public sign-ups are disabled. Admins can copy the link from the Members page.
 
-  If you use email invitations with SMTP configured, password-based accounts must accept the emailed invite link or verify their email first. OAuth sign-in requires the corresponding provider to be enabled in the admin settings. Points estimates now require numeric values; category estimates still accept text.
+  If you signed up with a password and haven't verified your email, your first sign-in by code, OAuth or password reset will replace your password, sign out other sessions and disable your API tokens. You can set a new password in your profile. Instance admins are exempt.
 
-  Legacy Space links now require sign-in and project membership; use the board's `/issues/<anchor>` share link for public access. Unsupported inline text styles are removed the next time content is saved.
+  - Security fixes keep private work items out of guest notifications, reports and shared boards.
+  - Archived work items now appear in grouped views.
+  - Duplicating a page keeps its embedded work items.
+  - Analytics now use the correct date ranges and show module names in exports.
 
-  Full release notes can be found at https://github.com/makeplane/plane/releases/tag/v1.5.2
+  Full release notes can be found at https://github.com/makeplane/plane/releases/tag/v1.5.3
 torOnly: false
 submitter: al-lac
 submission: https://github.com/getumbrel/umbrel-apps/pull/4126

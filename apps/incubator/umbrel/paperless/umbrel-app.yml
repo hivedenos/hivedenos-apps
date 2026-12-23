@@ -30,46 +30,46 @@ environment:
       Only needed if the Consume folder is on a network share, because Paperless-ngx can't notice new files there on its own. Enter how often to check for new files, in seconds, for example 60. Leave empty otherwise.
 category: files
 name: Paperless-ngx
-version: "3.6.2"
-tagline: Transform your physical documents into a searchable online archive
+version: "3.6.3"
+tagline: Turn your paper documents into a searchable archive
 description: >-
-  Paperless-ngx is a community-supported open-source document management system that transforms your physical documents into a searchable online archive so you can keep, well, less paper.
+  Paperless-ngx turns the letters, bills, receipts and contracts you scan or photograph into a searchable archive on your Umbrel, so you can find any document in seconds and keep less paper around.
 
-  - Organize and index your scanned documents with tags, correspondents, types, and more.
+  - Reads the text in every document, even scans and phone photos, so you can search for any word inside them. English, German, French, Italian and Spanish work out of the box, and you can add many more languages.
 
-  - Your data is stored locally on your server and is never transmitted or shared in any way.
+  - Learns how you file and adds tags, correspondents and document types to new documents for you.
 
-  - Performs OCR on your documents, adding searchable and selectable text, even to documents scanned with only images.
+  - Brings documents in from a folder your scanner saves to, from email attachments, or straight from your browser.
 
-  - Utilizes the open-source Tesseract engine to recognize more than 100 languages.
+  - Handles PDFs, images, plain text and Office files (Word, Excel, PowerPoint and their LibreOffice equivalents).
 
-  - Documents are saved as PDF/A format which is designed for long term storage, alongside the unaltered originals.
+  - Keeps your original files next to an archive copy in PDF/A, a format made for long-term storage. Files are stored as ordinary files on disk, with folder and file names you can set yourself.
 
-  - Uses machine-learning to automatically add tags, correspondents and document types to your documents.
+  - Add notes, custom fields such as amounts, and saved views. Set up workflows that act on documents as they arrive, and share documents with other users or by link.
 
-  - Supports PDF documents, images, plain text files, Office documents (Word, Excel, PowerPoint, and LibreOffice equivalents) and more.
-
-  - Paperless stores your documents plain on disk. Filenames and folders are managed by paperless and their format can be configured freely with different configurations assigned to different documents.
+  - Connect it to the Ollama app to ask questions about your documents in plain language and get answers that point to their sources, without your documents leaving your Umbrel.
 releaseNotes: |-
-  Before updating from 2.x, back up your data and decrypt any documents using legacy encryption. If you're on a version older than 2.20.15, don't update directly to 3.x. You need to upgrade to 2.20.15 first. See https://github.com/paperless-ngx/paperless-ngx/blob/v3.6.2/docs/migration-v3.md
+  Before updating from 2.x, back up your data and decrypt any documents that use legacy encryption. If you're on a version older than 2.20.15, upgrade to 2.20.15 first. Don't jump straight to 3.x.
 
-  If you share documents, check who should see their notes. Readers now need permission to view notes as well as access to the document.
+  Check that your 2.x integrations use API version 9 or later and that consume scripts use environment variables instead of positional arguments. See https://github.com/paperless-ngx/paperless-ngx/blob/v3.6.3/docs/migration-v3.md
 
-  If email imports failed before 3.6.1-patch.1, open Mail after updating and choose “View Processed Mail” next to the rule. Select only the failed entries, click “Delete selected” and confirm. Paperless retries them on the next check. Raise the rule's maximum age for older messages (the default is 30 days). Attachments saved separately will be imported again.
+  If you transfer an OCR template to another user, automatic OCR may turn off. Ask the new owner to review and re-enable it.
 
   If you're skipping earlier updates:
 
-  - Check any integrations you used with 2.x. Version 3 dropped API versions below 9 and positional arguments for pre- and post-consume scripts.
-  - If your scanner saves files to Home/paperless/consume, select that folder in the app's Consume setting. Since 3.4.2-patch.2, pending files move to app storage automatically. Earlier exports stay in Home/paperless/export.
-  - If you're upgrading from a version older than 3.6.0, sign in again after updating. If sign-in fails, wait a few minutes and retry.
+  - If your scanner sends files to Home/paperless/consume, select that folder in the app's Consume setting. Since 3.4.2-patch.2, pending files move to app storage and past exports stay in Home/paperless/export.
+  - If you're coming from before 3.6.0, sign in again after updating. If that fails, wait a few minutes and retry.
+  - To retry email imports that failed before 3.6.1-patch.1, open Mail after updating and choose “View Processed Mail” beside the rule. Select only failed entries and confirm “Delete selected”. Paperless retries them on the next check. Increase the rule's maximum age for older mail (default: 30 days). Separately saved attachments will be imported again.
+  - If you share documents, check who has permission to view notes. Document access alone no longer includes notes.
 
-  What's fixed in 3.6.2:
+  What's fixed in 3.6.3:
 
-  - Document notes show the latest changes, and search uses the page count of the latest document version.
-  - The Open button on dashboard cards takes you to the right view again.
-  - Workflow filters ignore deleted custom fields, and archived documents sent by email are correctly identified as PDFs.
+  - Searches for references like ORD-2003 now require both parts, so ORD-2001 alone won't match.
+  - Shared editors can still edit OCR templates, but only the owner or an administrator can switch automatic OCR on or off for an owned template.
+  - Keyboard shortcuts no longer trigger actions behind an open dialog, and forms are less likely to submit twice.
+  - Email imports now handle hidden null characters in subject lines and skip messages with missing IDs.
 
-  Full release notes can be found at https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.2
+  Full release notes can be found at https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.3
 backupIgnore:
   - data/redisdata/*
 developer: Paperless-ngx Community
