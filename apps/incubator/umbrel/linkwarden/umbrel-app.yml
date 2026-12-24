@@ -30,18 +30,24 @@ environment:
     note: >-
       Ollama model used for AI tagging, such as phi3:mini-4k. Download it in Ollama first.
 name: Linkwarden
-tagline: Bookmark Preservation for Individuals and Teams
+tagline: Save bookmarks with a full copy of every page
 category: social
-version: "2.17.0-patch.2"
+version: "2.18.0"
 port: 8233
 description: >-
-  📚 Linkwarden is a self-hosted, open-source collaborative bookmark manager to collect, organize and archive webpages.
+  Linkwarden is a bookmark manager that keeps a copy of every page you save. If a site changes or disappears, you still have your copy.
 
 
-  🛜 The objective is to organize useful webpages and articles you find across the web in one place, and since useful webpages can go away (see the inevitability of Link Rot), Linkwarden also saves a copy of each webpage as a Screenshot and PDF, ensuring accessibility even if the original content is no longer available.
+  When you save a link, Linkwarden stores the page in four formats: the webpage itself, a full-page screenshot, a PDF and a clean, readable version. In the readable version, you can highlight text in four colors and add notes.
 
 
-  👥 Additionally, Linkwarden is designed with collaboration in mind, sharing links with the public and/or allowing multiple users to work together seamlessly.
+  Organize your links into collections and sub-collections, add tags, and pin the ones you use most. You can search by title, address, description or tag.
+
+
+  Share a collection with other people on your Linkwarden as viewers, contributors or admins, or publish it as a page that people can view without an account.
+
+
+  Linkwarden can import bookmarks from your browser, Pocket, Wallabag, Omnivore or another Linkwarden. To save pages as you browse, use its browser extension or its iPhone and Android apps.
 developer: Linkwarden
 website: https://linkwarden.app
 submitter: al-lac
@@ -52,26 +58,21 @@ gallery:
   - 1.webp
   - 2.webp
   - 3.webp
+  - 4.webp
+  - 5.webp
 defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: |-
-  🚨 **After updating, sign in to Linkwarden again and create new access tokens (Settings > Access Tokens) for any browser extension, mobile app or integration.** Your bookmarks and collections are kept. This update includes important security improvements.
+  **Before updating, back up your Linkwarden data.** Linkwarden updates its database automatically on first start.
 
-  Previous Linkwarden 2.17.0-patch.1 release notes:
+  If you're upgrading from a version older than 2.17.0-patch.2, sign in again after updating. Create new tokens under Settings > Access Tokens for any browser extensions, mobile apps or integrations that use them. Your bookmarks and collections are kept.
 
-  This update lets you connect an AI provider, such as OpenAI or the Ollama app, in Linkwarden's app settings on umbrelOS 2.0 for automatic tagging.
+  - Put a phrase in double quotes to search for those words together.
+  - Linkwarden now hides cookie banners and ads before saving a copy of a page.
+  - You can upload self-contained HTML pages directly from the Upload File dialog.
+  - Bookmarks without a preview now show a colored placeholder.
+  - Linkwarden limits repeated sign-in attempts to help protect your account.
 
-  Previous Linkwarden 2.17.0 release notes:
-
-  This release adds custom link ordering, smoother browsing of large collections, and security improvements.
-
-  - Drag links into a custom order within collections.
-  - Browse large lists of links, collections, and tags more smoothly.
-  - Import bookmarks more reliably while preserving their original dates.
-  - Benefit from stronger password protection and other security fixes.
-
-  Changing your password now signs out other devices and revokes access tokens. Sign back into browser extensions and integrations after changing your password.
-
-  Full release notes can be found at https://github.com/linkwarden/linkwarden/releases/tag/v2.17.0
+  Full release notes can be found at https://github.com/linkwarden/linkwarden/releases/tag/v2.18.0
 path: ""

@@ -4,16 +4,34 @@ storage:
   dataRoot: data
 name: changedetection.io
 category: automation
-version: "0.71.4"
+version: "0.71.5"
 tagline: Website change detection and alerts
 description: >-
-  Never miss an important change on the web again. changedetection.io watches websites, pages, JSON APIs,
-  and PDFs for you and sends an alert the moment something changes.
+  changedetection.io checks web pages for you on a schedule and tells you what changed. Add a link, choose how often to check it, and get an alert when something is different.
 
 
-  Track price drops and restocks on product pages, monitor release notes and changelogs,
-  watch status pages for outages, follow legal or policy document updates, or keep an eye
-  on any page that matters to you. Set a check interval, define what to watch for, and let it run quietly in the background.
+  To read the RSS feed in an RSS reader, first set a password in changedetection.io under Settings, General. Then right-click changedetection.io on your umbrelOS home screen, open Settings and turn off "Require Umbrel login". Without that password, anyone who can reach the app's address can use the whole app.
+
+
+  Use it to watch:
+
+
+  - Price drops and restocks on product pages, with a price history chart
+
+  - Release notes, changelogs, and status pages
+
+  - Terms, policies, permits, and other official pages
+
+  - Listings, timetables, JSON APIs, and PDFs
+
+
+  It keeps a history of each page, so you can compare any two versions with added and removed text highlighted. Point a watch at one part of a page, ignore lines that always change (such as timestamps), or only get an alert when certain words appear or a price falls below your limit.
+
+
+  Alerts can go to email, Discord, Telegram, Slack, Home Assistant, and over 140 other services, or to an RSS feed. You can also connect an AI provider, including a local model through Ollama, to get plain-language summaries of what changed.
+
+
+  The app reads pages without a full web browser, so sites that only load with JavaScript may not work.
 developer: dgtlmoon
 website: https://changedetection.io/
 repo: https://github.com/dgtlmoon/changedetection.io
@@ -31,12 +49,12 @@ defaultPassword: ""
 dependencies: []
 submitter: al-lac
 releaseNotes: |-
-  Before updating from a version older than 0.71.2, review any FTP watches and local network integrations. FTP watches are disabled by default, and security checks may block notifications, proxies, and browsers that use private addresses.
+  If you're on a version earlier than 0.71.2, review your FTP watches and local network integrations before updating. FTP watches are off by default, and security checks may block notifications, proxies, and browsers that use private addresses.
 
-  - You can now log out of all changedetection.io sessions from Settings without changing your password.
-  - A new Failed tab makes missed notifications easier to find. The app retries notifications blocked by a setting when it restarts after you fix that setting.
-  - Large watch lists load faster, and stalled downloads stop after five minutes so other checks can run.
-  - Security fixes hide sensitive notification details and prevent monitored pages from inserting HTML into change reports and Markdown notifications.
+  - If you limit watch history, a page that returns to earlier text no longer loses its newest snapshot or skips the alert.
+  - Price watches now detect changes to and from zero.
+  - Change reports no longer highlight an unchanged word when a new word appears at the end of a line.
+  - The menu and Edit button stay on screen when you view the watch list on a phone.
 
-  Full release notes can be found at https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.4
+  Full release notes can be found at https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.5
 submission: https://github.com/getumbrel/umbrel-apps/pull/5704
