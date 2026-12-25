@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: Jackett
-version: "0.25.242"
+version: "0.25.267"
 tagline: Search all your torrent trackers at once
 description: >-
   Jackett searches torrent indexers, also called trackers, from one place, and lets apps such as Sonarr,
@@ -60,14 +60,21 @@ gallery:
   - 4.webp
 path: ""
 releaseNotes: |-
-  If you skipped recent updates, replace any AstraTorrent, alingPT, TR4KER or TorrentProject2 indexers you still use. For Secret Cinema, use an API key from your account’s Access Settings instead of a username and password.
+  StageAbove (API) replaces both PTSKIT indexers. If you used a login cookie for PTSKIT, enter your API token and passkey from your StageAbove account in Jackett after updating.
 
-  - Restores support for the PTYING indexer.
-  - Adds “HUN” to Hungarian movie and TV results from nCore so Sonarr and Radarr can recognize the language.
-  - Fixes sign-in on XtremeBytes and download links on BlueRoms.
-  - Updates categories for LinuxTracker, Golden Gate and RuTracker, along with site addresses for several indexers.
+  If you skipped recent updates:
 
-  Full release notes can be found at https://github.com/Jackett/Jackett/releases/tag/v0.25.242
+  - For SpeedApp and RetroFlix, open or create an RSS feed on each tracker and copy the Torznab API key from “Connect a client” into Jackett.
+  - For Secret Cinema, get your API key from Access Settings.
+  - Replace any AstraTorrent, alingPT, TR4KER or TorrentProject2 indexers you still use.
+
+  What’s new:
+
+  - Added an HD-Torrents indexer for accounts with two-factor authentication.
+  - Added the Films québécois category to LeSaloon.
+  - Fixed a filter that could hide matching results from SpeedApp and RetroFlix.
+
+  Full release notes can be found at https://github.com/Jackett/Jackett/releases/tag/v0.25.267
 permissions:
   - STORAGE_DOWNLOADS
 torOnly: false
