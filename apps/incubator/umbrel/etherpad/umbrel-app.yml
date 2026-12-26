@@ -3,7 +3,7 @@ id: etherpad
 name: Etherpad
 tagline: Write documents together in real time
 category: files
-version: "3.3.30"
+version: "3.4.0"
 port: 9002
 description: >-
   Etherpad is a collaborative text editor that everyone can type in at the same time.
@@ -46,14 +46,13 @@ gallery:
   - 3.webp
   - 4.webp
 releaseNotes: |-
-  Etherpad recommends updating promptly. This release fixes security issues that could let someone fill your storage or crash Etherpad through file uploads or session transfers.
+  Etherpad recommends updating promptly. If a file you exported from an earlier pad revision won't import, export that revision again after updating. The fix applies only to new .etherpad files.
 
-  - Separate numbered lists now start at 1 when you import a document.
-  - Nested lists keep the same numbering you see in the editor when you export to plain text.
-  - The editing toolbar stays in place when the keyboard opens on iPhone.
-  - Etherpad now rejects API forms larger than 10 MB. This limit does not apply to pad imports.
+  - Etherpad now disconnects people who lose access to a group pad so they stop receiving new edits and chat messages.
+  - When several edits arrive at once, each collaborator now receives them once and in order.
+  - On iPhone, scrolling up no longer snaps you back to the cursor, and the toolbar stays above the keyboard.
 
-  Full release notes can be found at https://github.com/ether/etherpad/releases/tag/v3.3.30
+  Full release notes can be found at https://github.com/ether/etherpad/releases/tag/v3.4.0
 dependencies: []
 path: ""
 defaultUsername: "admin"
