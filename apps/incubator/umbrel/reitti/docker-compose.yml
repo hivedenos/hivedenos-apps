@@ -5,7 +5,7 @@ services:
       APP_PORT: 8080
 
   app:
-    image: dedicatedcode/reitti:5.14.3@sha256:bd2b768ea1401f7bab755fd254144efc77bddb0c80163fe8f1aab13bf9a16939
+    image: dedicatedcode/reitti:5.14.4@sha256:760316b87f6cc080d23acd2d764ebce1d6a9546dba971f6cd609e38d3a5ef11e
     restart: on-failure
     depends_on:
       postgis:
@@ -52,7 +52,7 @@ services:
       retries: 5
 
   tile-cache:
-    image: dedicatedcode/reitti-tile-cache:5.14.3@sha256:e132c113b2a623e908a2e95f9e3d4d464a8366d75bedf3c17597800f20b38634
+    image: dedicatedcode/reitti-tile-cache:5.14.4@sha256:cad39ea081a75776ecb411b9c8d022e8dafe66954dd284df00ed971a38c05455
     restart: on-failure
     healthcheck:
       test: ["CMD-SHELL", "curl -f -s -o /dev/null -H \"X-Reitti-Upstream-Url: https://tiles.dedicatedcode.com\" http://localhost/custom/planet/latest/0/0/0.pbf || exit 1"]

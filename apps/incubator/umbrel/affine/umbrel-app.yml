@@ -3,7 +3,7 @@ id: affine
 name: Affine
 tagline: Docs, whiteboards and databases in one place
 category: files
-version: "0.27.4"
+version: "0.27.5"
 port: 3013
 description: >-
   Affine is an open source alternative to Notion and Miro in one app. Every doc is both a page and a whiteboard: write it as a page, then switch to the canvas and sketch, map and arrange the same content.
@@ -38,19 +38,19 @@ gallery:
   - 3.webp
   - 4.webp
   - 5.webp
-releaseNotes: >-
-  This is a follow-up to AFFiNE 0.27. If you're updating from a pre-0.27 version, only clients on version 0.26 or newer are supported for sync, and advanced self-host configuration should be migrated to config.json per AFFiNE's docs.
+releaseNotes: |-
+  Before updating, back up your Affine database, uploads and settings.
 
+  Upgrading from before 0.27? Sync requires desktop and mobile apps on 0.26 or later. Update Affine on Umbrel before switching those apps to 0.27. If you customized server settings through environment variables, see how to move them to config.json: https://docs.affine.pro/self-host-affine/install/configuration
 
-  Key improvements in 0.27.4 include:
-    - Improved BYOK model editing
-    - Fixed code block line-number triggers and trashed-doc journal visibility
-    - Improved OneNote imports and Android keyboard compatibility
-    - Improved backend stability for long records and reduced memory usage during server-side garbage collection
-    - Updated AI model support for GPT 5.6 and Gemini 3.7
+  If you use your own AI API keys, you may need to set them up again after updating.
 
+  - Switch between reading and editing from the top of a page.
+  - Save different display settings for each collection.
+  - Turn existing blocks into callouts and view Mermaid diagrams in full screen.
+  - Sync attachments imported by older desktop apps and load images and link previews more reliably.
 
-  Full release notes can be found at https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4
+  Full release notes can be found at https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5
 dependencies: []
 path: ""
 defaultUsername: ""

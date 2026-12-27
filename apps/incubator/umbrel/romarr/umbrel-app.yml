@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: media
 name: ROMarr
-version: "1.31.0"
+version: "1.31.1"
 tagline: The *arr for games
 description: >-
   Request a title and ROMarr searches your indexers through Prowlarr, hands the winner to your download client, verifies what arrived and files the game into your library where it can actually be played. If you run Radarr for films and Sonarr for TV, this is the missing one.
@@ -41,17 +41,16 @@ defaultUsername: ""
 defaultPassword: ""
 deterministicPassword: true
 releaseNotes: |-
-  If you turned off certificate verification in the built-in Usenet downloader, turn it back on before reconnecting over TLS. Add your provider's CA certificate if it uses a private certificate authority.
+  If you disabled certificate verification in the built-in Usenet downloader, turn it back on before reconnecting over TLS. Add your provider's CA certificate if it uses a private certificate authority.
 
-  Updating from before 1.24? If you've loaded a DAT file, ROMarr now rejects cartridge downloads that don't match it by default. Disable the verified-import requirement only if you want to accept unverified files.
+  Updating from before 1.24? ROMarr now rejects cartridge downloads that don't match a loaded DAT file by default. Only turn off verified imports if you want to accept unverified files.
 
-  - ROM Hub now checks inside archives and removes console downloads that contain unexpected executable files or scripts.
-  - You can update ROM Hub plugins together, test their connections and choose how each plugin delivers files.
-  - Retry failed downloads in bulk and track progress for Deluge, SABnzbd and NZBGet. Searches are less likely to pick the wrong game in a series.
-  - The default theme now changes with the seasons. You can pin a favorite in Settings → Themes, and any theme you've already chosen stays in place.
-  - SABnzbd's new Remove Completed option deletes a job's download folder after a successful import. It's off by default.
+  - Interactive searches are faster because ROMarr checks multiple sources at once. You can also skip the “Other” category in Prowlarr settings.
+  - Backlog Insights shows your playtime, completion trends and suggestions for what to play next.
+  - PC game pages and Backlog Roulette now show ProtonDB ratings and Steam Deck compatibility.
+  - Sync a public GOG wishlist or import a CSV wishlist without splitting game titles that contain commas.
 
-  Full release notes: https://github.com/BlizzHacker/romarr/releases/tag/v1.31.0
+  Full release notes: https://github.com/BlizzHacker/romarr/releases/tag/v1.31.1
 torOnly: false
 permissions:
   - STORAGE_DOWNLOADS

@@ -6,13 +6,13 @@ services:
       APP_PORT: 3010
 
   web:
-    image: ghcr.io/toeverything/affine:0.27.4@sha256:b649f5ce2384ffdf13c23bccf81d759e15973d59d0b0058af65d895a84373099
+    image: ghcr.io/toeverything/affine:0.27.5@sha256:972600b96043648d6ddc5587298d18ad020507c969c779475877157567d0c687
     restart: on-failure
     environment:
       - AFFINE_CONFIG_PATH=/root/.affine/config
       - REDIS_SERVER_HOST=affine_redis_1
       - DATABASE_URL=postgres://affine:affine@affine_db_1:5432/affine
-      - AFFINE_INDEXER_ENABLED=false
+      - DEPLOYMENT_TYPE=selfhosted
       - NODE_ENV=production
     volumes:
       - ${APP_DATA_DIR}/data/config:/root/.affine/config
@@ -26,7 +26,7 @@ services:
         condition: service_completed_successfully
 
   migration:
-    image: ghcr.io/toeverything/affine:0.27.4@sha256:b649f5ce2384ffdf13c23bccf81d759e15973d59d0b0058af65d895a84373099
+    image: ghcr.io/toeverything/affine:0.27.5@sha256:972600b96043648d6ddc5587298d18ad020507c969c779475877157567d0c687
     restart: on-failure
     command:
       ['sh', '-c', 'node ./scripts/self-host-predeploy.js']
@@ -34,7 +34,7 @@ services:
       - AFFINE_CONFIG_PATH=/root/.affine/config
       - REDIS_SERVER_HOST=affine_redis_1
       - DATABASE_URL=postgres://affine:affine@affine_db_1:5432/affine
-      - AFFINE_INDEXER_ENABLED=false
+      - DEPLOYMENT_TYPE=selfhosted
       - NODE_ENV=production
     volumes:
       - ${APP_DATA_DIR}/data/config:/root/.affine/config

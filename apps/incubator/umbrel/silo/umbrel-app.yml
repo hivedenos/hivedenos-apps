@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Silo
-version: "2026.12.16"
+version: "2026.12.26"
 tagline: Your own S3 storage for backups and apps
 description: >-
   Silo gives your backup tools and apps a private place to save files on your Umbrel. It speaks S3, the storage standard made popular by Amazon, so software that lets you enter your own S3 address can use it instead of a rented cloud bucket. That includes Duplicati, Nextcloud, Memos, restic, Kopia and rclone.
@@ -34,16 +34,17 @@ description: >-
 
   Silo keeps a single copy of your data on your Umbrel, not a redundant one.
 releaseNotes: |-
-  Back up your data, access policies, configuration, and encryption keys before updating. Pause writes during the update. Stored objects and their child paths are now listed independently: review expiration rules and quota headroom before restarting. If you use mirrors, pause both directions, upgrade both sites and clients, and rebuild inventories before resuming automatic removal.
+  Wait to update if you purge delete markers by version ID across replicas. Pause these purges: a delayed marker can hide the latest file on one replica. Keep version IDs and replication logs, and check current and older versions at each site. Also wait if you rely on webhooks and cannot recover missed events.
 
-  Finish or cancel existing batch jobs before upgrading, and resubmit unfinished legacy jobs afterward. Do not downgrade while new-format jobs are pending or paused. For multi-server deployments or KES encryption, follow the coordinated upgrade and key-rotation precautions in the full release notes.
+  Before updating, pause writes and mirrors. Back up your files, settings, access policies, encryption keys and notification queues. Check expiration rules and quotas. If you're on a version before 2026.12.16, files like reports/2025.csv can now expire even when a separate file named reports exists. Rebuild mirror inventories and preview changes in both directions before resuming.
 
-  - Fixed missing child objects in listings, usage scans, and lifecycle processing.
-  - Improved object-version preservation, conditional copies, and replication delete handling.
-  - Strengthened access-policy checks, credential redaction, and upload validation.
-  - Improved Object Lock enforcement for uploads and retention-protected objects.
+  If you're on 2026.10.26 or earlier, finish or cancel batch jobs before updating and resubmit unfinished jobs afterward. Don't downgrade to that version while new jobs are pending or paused.
 
-  Full release notes: https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-16T00-00-00Z
+  - Folders load faster in large buckets with versioning enabled.
+  - Silo restores notification rules after temporary startup problems. Check the first notification after restarting.
+  - Unsupported S3 requests no longer accidentally create or delete buckets.
+
+  Full release notes: https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-26T00-00-00Z
 developer: PGSTY
 website: https://silo.pgsty.com
 dependencies: []

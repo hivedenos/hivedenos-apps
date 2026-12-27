@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T08:08:19Z",
+  "generated_at": "2026-12-27T08:00:52Z",
   "total_apps": 464,
-  "catalog_sha256": "c3a7084f583c859af450772d0f3e4a036c05f6e9e8224682ae8f17e854bbf35a",
+  "catalog_sha256": "efcd2f6f60d22dabbcc8865a0edaf5de7f2497af9ce7c6e5de3f6591f80acf97",
   "channels": {
     "stable": {
       "total_apps": 1,
@@ -24,9 +24,9 @@
     {
       "id": "umbrel",
       "repo": "https://github.com/getumbrel/umbrel-apps.git",
-      "commit": "dad35a6b6ee5fac4f1cc33d865ebdf776b628300",
+      "commit": "323795b3eea3c2962efc4734f33cd35350046b6c",
       "total_apps": 464,
-      "generated_at": "2026-12-26T07:54:56Z"
+      "generated_at": "2026-12-27T07:55:04Z"
     }
   ]
 }

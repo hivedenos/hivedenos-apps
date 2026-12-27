@@ -7,7 +7,7 @@ services:
       APP_PORT: 9001
 
   server:
-    image: pgsty/silo:RELEASE.2026-12-16T00-00-00Z@sha256:e4c99e238f95c277084ff4ea3d1767cda5cd53739d1405d86f5bb6cfa5022d8f
+    image: pgsty/silo:RELEASE.2026-12-26T00-00-00Z@sha256:4689ceceda2aa0fd266c3c25036442a5c3af47abff78598a29c6df567c0942b8
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m

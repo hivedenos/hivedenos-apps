@@ -10,7 +10,7 @@ environment:
 name: Tududi
 tagline: Tasks, projects and daily plans for work, home and family
 category: files
-version: "2.1.8"
+version: "2.1.9"
 port: 3382
 description: >-
   Tududi is a task and project manager that keeps work, home and family in one place. Type a task the way you'd say it, such as "Pick up the dry cleaning next fri #errands @Sam", and Tududi picks out the date, tags, project and person for you.
@@ -39,12 +39,12 @@ gallery:
   - 4.webp
   - 5.webp
 releaseNotes: |-
-  - Fixed several security issues, including one that let collaborators keep access to tasks and notes after you moved them out of a shared project.
-  - Subtasks now stay in the same project, area and goal as their parent task.
-  - Daily and weekly tasks now repeat according to your local calendar.
-  - Habits incorrectly marked as complete in older backups now appear in your task lists again.
+  - Tasks and notes that others add to projects you own now appear in your lists, search results and exports.
+  - Recurring tasks now include the final day of the schedule in every time zone.
+  - Cancelled and archived tasks no longer count as open in your stats.
+  - Clicking an attachment button no longer saves the task before you're ready.
 
-  Full release notes can be found at https://github.com/chrisvel/tududi/releases/tag/v2.1.8
+  Full release notes can be found at https://github.com/chrisvel/tududi/releases/tag/v2.1.9
 dependencies: []
 path: ""
 deterministicPassword: true

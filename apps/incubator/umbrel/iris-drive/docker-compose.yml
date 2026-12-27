@@ -5,7 +5,7 @@ services:
       APP_PORT: 38190
 
   web:
-    image: ghcr.io/mmalmi/iris-drive-umbrel:v0.1.63@sha256:934985ab0386bdfcb8270c874c2a91bd68fd77d09d842d6a19282800b965cb30
+    image: ghcr.io/mmalmi/iris-drive-umbrel:v0.1.64@sha256:4e45b59a624740b146be1119a017141961fe7a1caeb5012f78001579c5311e5e
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m

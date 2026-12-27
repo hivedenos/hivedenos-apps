@@ -5,7 +5,7 @@ storage:
 name: OpenReader
 tagline: Hear your books and documents read aloud
 category: ai
-version: "5.8.0"
+version: "5.8.1"
 port: 3391
 description: >-
   OpenReader reads your books and documents aloud in a natural voice, and lights up each word as it's spoken. Follow along on the page, or press play and just listen.
@@ -34,17 +34,14 @@ gallery:
   - 4.webp
   - 5.webp
 releaseNotes: |-
-  ⚠️ Before updating, back up your OpenReader data. If you're on v4 or earlier, export important documents and audiobooks first. Version 5 deletes older generated audio and audiobooks. Use the original browser to recover documents saved only there.
+  ⚠️ Before updating from a version earlier than 5.7, back up your OpenReader data.
 
-  If you're on a version before 5.2, note your place in EPUB books before updating. They'll reopen at the beginning.
+  - Version 4 or earlier: Export documents and audiobooks you want to keep. Use the original browser for documents saved only there. Version 5 removes older generated audio and audiobooks.
+  - Any version before 5.2: Note your place in EPUB books. They'll reopen at the beginning.
 
-  - Adjust bass, mids and treble or soften sharp S sounds as you listen, without changing exported audiobooks.
-  - Find chapters, bookmarks, highlights, settings and audiobook export in one reader menu.
-  - Browse text previews and article covers in the library, which now loads more documents as you scroll.
-  - Saved highlights now match the text you select more closely.
-  - This update fixes security issues and prevents settings from carrying over when you switch accounts.
+  On small screens, the library sidebar once again shows an outline around Add Documents and a divider above Settings.
 
-  Full release notes can be found at https://github.com/richardr1126/openreader/releases/tag/v5.8.0
+  Full release notes can be found at https://github.com/richardr1126/openreader/releases/tag/v5.8.1
 dependencies:
   - kokoro
 path: ""

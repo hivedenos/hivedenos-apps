@@ -3,7 +3,7 @@ id: homehub
 name: HomeHub
 tagline: A modern hub for family organization
 category: files
-version: "0.7.0"
+version: "0.7.1"
 port: 5059
 description: >-
   HomeHub is one shared page for running a household. Reminders, chores, shopping, spending, recipes and notes all live in one place that the whole family can open from a phone, a laptop or an old tablet on the kitchen counter. There are no accounts to create in the app: everyone just picks their name from a menu.
@@ -61,20 +61,16 @@ gallery:
   - 4.webp
   - 5.webp
   - 6.webp
-releaseNotes: >-
-  Back up your data before updating. HomeHub automatically upgrades its database on first start.
+releaseNotes: |-
+  Back up your data before updating. HomeHub upgrades its database automatically on first start.
 
+  If you use the API, review your tokens before updating. Existing tokens can now list items deleted in the last seven days from tools they can read, including who deleted them. Tokens with permission to delete can also restore eligible items on behalf of the person who added them.
 
-  - Added a Trash page to restore deleted household items for up to seven days. Existing calendar trash moves there automatically.
+  - Restart your MCP client after updating to use the new Trash tools. Restore recurring items on HomeHub’s Trash page.
+  - Splitting a recurring expense now keeps the original billing day and no longer adds a charge when no payment is due. Earlier splits keep their existing dates.
+  - HomeHub now saves reminders without a category if the category isn't listed in config.yml.
 
-  - Added weather information, expanded delete permissions, and full per-token activity history to the optional API and MCP integration. Existing tokens keep their previous permissions; restart your MCP client to discover the new tools.
-
-  - Fixed chores disappearing when recurring schedules are disabled and improved calendar loading and dark-mode readability.
-
-  - Prevented requests without a selected user from modifying items without a creator.
-
-
-  Full release notes can be found at https://github.com/surajverma/homehub/releases/tag/v0.7.0
+  Full release notes can be found at https://github.com/surajverma/homehub/releases/tag/v0.7.1
 dependencies: []
 path: ""
 defaultUsername: ""

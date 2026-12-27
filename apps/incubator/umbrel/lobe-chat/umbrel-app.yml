@@ -3,7 +3,7 @@ id: lobe-chat
 name: Lobe Hub
 tagline: Your own team of AI agents
 category: ai
-version: "2.3.10"
+version: "2.3.12"
 port: 7455
 description: >-
   Build a team of AI agents and chat with them in one place. Give each agent a name, instructions, a model and the tools it needs. Talk to one, or bring several into a group chat to work on something together.
@@ -32,17 +32,19 @@ defaultUsername: ""
 defaultPassword: ""
 dependencies: []
 releaseNotes: |-
-  Back up your Lobe Hub data before updating. Choose a quiet time and leave the app running while it updates the database. Large chat histories may take longer. Downgrading after migration is untested.
+  Back up your Lobe Hub data before updating. Choose a quiet time and leave the app running while it updates the database. This can take longer if you have a lot of chat history or tool calls. Downgrading after the update is untested.
+
+  If you connect an MCP client to Lobe Hub, change the end of its server URL from /api/v1/mcp to /mcp after updating. The old address no longer works.
 
   If you're skipping earlier updates, review sharing for workspace skills, goals, subscription accounts, and connectors. Existing workspace skills may be public by default. For bots that should respond only to keywords, turn off Proactive participation in channel settings.
 
   Open Lobe Hub over HTTP. If the address starts with https://, change it to http://.
 
-  - Agent mode replaces Chat mode for new and existing conversations.
-  - Reopen recent conversations from the sidebar. Links with a message now open a draft instead of sending it automatically.
-  - Choose any time zone for scheduled tasks and control success notifications for each task.
-  - Long conversations load more efficiently, and agent runs reuse information from earlier steps.
-  - Security fixes tighten access to private conversations, uploaded files, and connected accounts.
+  - Search within a conversation without opening the sidebar.
+  - Find documents and knowledge bases in one place, and preview or download files directly from their cards.
+  - Add, edit, or remove what agents remember about your preferences and activities.
+  - Lobe Hub saves a new version each time you edit a library skill and keeps the latest 100 versions.
+  - Password reset links now expire when you change your email address.
 
-  Full release notes are available at https://github.com/lobehub/lobehub/releases/tag/v2.3.10
+  Full release notes are available at https://github.com/lobehub/lobehub/releases/tag/v2.3.12
 path: ""

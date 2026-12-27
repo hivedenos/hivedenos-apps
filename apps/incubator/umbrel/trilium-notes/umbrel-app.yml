@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Trilium Notes
-version: "v0.108.1"
+version: "v0.109.0"
 tagline: Build your personal knowledge base
 description: >-
   Trilium Notes keeps everything you know in one tree of notes, as deep as you need it. There are no separate folders: any note can hold other notes, and the same note can live in several places at once, so a recipe can sit under both Kitchen and Garden without being copied.
@@ -61,17 +61,15 @@ torOnly: false
 submitter: Pranshu Agrawal
 submission: https://github.com/getumbrel/umbrel-apps/pull/199
 releaseNotes: |-
-  Update your desktop and mobile clients alongside your server to keep synchronization compatible. Your database is automatically backed up and migrated when needed; older Trilium versions cannot open a database migrated by a newer release.
+  Update Trilium on your Umbrel and all your desktop and mobile devices together to keep notes in sync. The Android app now requires Android 8 or later. Trilium automatically backs up your database before upgrading it. Older versions can't open the upgraded database.
 
+  After updating, sign in again and check the security records under Options → Password & Auth on each device for settings Trilium restored. If you use two-factor authentication (TOTP), remove it and set it up again before downloading a backup. Older backups could expose your authenticator secret.
 
-  - Fix mobile synchronization with passwords containing accented letters and prevent sync repairs from erasing large files on the server
-  - Keep new notes protected when created inside protected notes on mobile
-  - Fix freezes when expanding note trees, viewing large code-note revisions, and opening collections
-  - Preserve text-list styling when saving notes
-  - Fix private shared-note content appearing on public pages and strengthen safe archive imports
+  - Set recurring reminders on notes and organize tasks by due date or priority in the new Task List (beta). Existing dates on #due and #reminder labels can now trigger notifications.
+  - Import Samsung Notes files, including handwriting, and export annotated PDFs with all pages intact.
+  - Open large note maps faster and fold sections of code in text notes.
+  - Fix sync stalls with large attachments and improve security for sign-in, shared pages and protected notes.
 
+  Skipping earlier releases? For multi-level #sorted rules, put # before each label name. If you're upgrading from before v0.104.0, backend scripting and the SQL console are off by default.
 
-  Upgrading from an older release? The legacy layout has been removed. Multi-level #sorted expressions must prefix label names with # (for example, #priority desc, #dueDate), and exact-value search requires full-value equality. ETAPI login and new-device synchronization require a TOTP code when two-factor authentication is enabled. Backend scripting and SQL console access are disabled by default when upgrading from pre-v0.104.0 releases.
-
-
-  Full release notes are available at https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1
+  Full release notes are available at https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0

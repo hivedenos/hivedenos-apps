@@ -7,8 +7,19 @@ services:
       APP_PORT: 3713
 
   app:
-    image: ghcr.io/egzola/otp-shelter:1.0.1@sha256:c8a8e0a65fdb0dbbcccedba6f7f421a86c88d64add0b6e767d8a68db02710359
-    user: "1000:1000"
+    image: ghcr.io/egzola/otp-shelter:1.0.2@sha256:ef20761a873d938493c07cb98d5aee0c7a08cfc39bfba90d3434e3de7d1d99fd
+    # 1.0.2 ships root-only (0600) app files. Fix only the image files,
+    # then run the server as node (1000:1000) as before.
+    user: "0:0"
+    cap_drop: [ALL]
+    cap_add: [SETGID, SETUID]
+    security_opt: ["no-new-privileges:true"]
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        chmod 0644 /app/package.json /app/server.js /app/public/*
+        exec su node -c 'exec node server.js'
     restart: on-failure
     stop_grace_period: 1m
     environment:

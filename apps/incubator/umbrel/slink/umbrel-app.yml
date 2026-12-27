@@ -5,7 +5,7 @@ storage:
 name: Slink
 tagline: Image hosting with a link for every picture
 category: files
-version: "1.14.8"
+version: "1.14.9"
 port: 8811
 description: >-
   Slink is an image sharing app of your own. Drop in a picture, or paste a screenshot, and it gets a short link. Everything you upload is private until you decide to share it.
@@ -40,12 +40,14 @@ gallery:
   - 4.webp
   - 5.webp
 releaseNotes: |-
-  - You can now download an entire collection as a ZIP file.
-  - Images appear sooner in feeds, and the loading indicator no longer flickers between pages.
-  - You can now use Slink in Arabic.
-  - This update also improves security and stability.
+  If you use a script to read image details from Slink’s API, switch it to read `caption` instead of `description` after you update Slink.
 
-  Full release notes can be found at https://github.com/andrii-kryvoviaz/slink/releases/tag/v1.14.8
+  - Slink now removes location and camera details from new PNG, WebP and AVIF uploads. If it can’t remove them, it rejects the upload.
+  - Fixed intermittent errors when opening an image’s info page.
+  - Moving nested tags now keeps their hierarchy intact.
+  - Reply notifications now show image thumbnails again.
+
+  Full release notes can be found at https://github.com/andrii-kryvoviaz/slink/releases/tag/v1.14.9
 dependencies: []
 path: ""
 defaultUsername: ""
