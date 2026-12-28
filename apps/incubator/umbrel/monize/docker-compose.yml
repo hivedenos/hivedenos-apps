@@ -7,7 +7,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/v1/mcp"
 
   frontend:
-    image: ghcr.io/kenlasko/monize-frontend:1.24.1@sha256:da9f18492cff2681940235ac210ce6f57e343bf6e0f66100f898e356e074ec1a
+    image: ghcr.io/kenlasko/monize-frontend:1.24.3@sha256:af64b3f15875c2562a5b528254a749d902502f2f38f611448faccc4028ed99c6
     restart: on-failure
     read_only: true
     tmpfs:
@@ -24,7 +24,7 @@ services:
       DISABLE_HTTPS_HEADERS: "true"
 
   backend:
-    image: ghcr.io/kenlasko/monize-backend:1.24.1@sha256:d825513525841b8b0d4768f48183d0ec76ddbe7ad64ff50555e5d33e13e1b02f
+    image: ghcr.io/kenlasko/monize-backend:1.24.3@sha256:9f6bac1d899857ef1eed6dc8a20b60845157fa8474a0c650f1e73bcd88432608
     user: "1000:1000"
     restart: on-failure
     read_only: true

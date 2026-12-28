@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T08:00:52Z",
-  "total_apps": 464,
-  "catalog_sha256": "efcd2f6f60d22dabbcc8865a0edaf5de7f2497af9ce7c6e5de3f6591f80acf97",
+  "generated_at": "2026-12-28T09:12:32Z",
+  "total_apps": 1233,
+  "catalog_sha256": "ab7e5012fc0a3dd72144744776c0c0d574a4df6a68728a8408c4f02fb02fbb17",
   "channels": {
     "stable": {
       "total_apps": 1,
@@ -16,17 +16,24 @@
       "warning": "Experimental builds. APIs and behavior may change without notice."
     },
     "incubator": {
-      "total_apps": 463,
+      "total_apps": 1232,
       "warning": "Candidate apps from external sources under evaluation."
     }
   },
   "sources": [
     {
+      "id": "awesome-docker-compose",
+      "repo": "https://awesome-docker-compose.com",
+      "commit": "html-29e1d5241b4a4fa8",
+      "total_apps": 770,
+      "generated_at": "2026-12-28T09:10:58Z"
+    },
+    {
       "id": "umbrel",
       "repo": "https://github.com/getumbrel/umbrel-apps.git",
-      "commit": "323795b3eea3c2962efc4734f33cd35350046b6c",
+      "commit": "373ae2df7b32cbf4b1bf93c42ef995f100fe71fe",
       "total_apps": 464,
-      "generated_at": "2026-12-27T07:55:04Z"
+      "generated_at": "2026-12-28T08:56:32Z"
     }
   ]
 }
